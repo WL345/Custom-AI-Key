@@ -1,0 +1,5 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">AI Key DND</string>
+    <string name="accessibility_service_description">This service monitors your AI key press to toggle Do Not Disturb mode. It does not collect or store any data.</string>
+</resources>
